@@ -1,3 +1,6 @@
+# Changelog v1.1.1
+- Fixed the Reopen Business button not working.
+
 # Changelog 1.1.0
 
 - Rebuilt the NowOpen phone UI.
